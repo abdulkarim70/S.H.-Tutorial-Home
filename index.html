@@ -337,8 +337,8 @@
                 <!-- Admission Form (Web3Forms) -->
                 <div class="lg:col-span-7 bg-slate-50 p-6 sm:p-8 md:p-10 rounded-3xl border border-slate-200 shadow-sm">
                     <form id="admission-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
-                        <!-- এখানে আপনার Web3Forms Access Key বসাবেন -->
-                        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY_HERE">
+                        <!-- Web3Forms Access Key -->
+                        <input type="hidden" name="access_key" value="c6555470-a204-4322-98e6-ebf40a911dd1">
                         <input type="hidden" name="subject" value="নতুন ভর্তির অনুরোধ - S.H. Tutorial Home">
                         <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
 
@@ -448,8 +448,8 @@
                             </div>
                             <h3 class="text-xl font-bold text-slate-900">লোকেশন</h3>
                         </div>
-                        <p class="text-slate-700 font-medium leading-relaxed mb-5">
-                            পাটনীপাড়া মোড়ের ১০ গজ পশ্চিমে হাতের বামপাশে
+                        <p class="text-slate-700 font-medium leading-relaxed mb-4 py-2">
+                            পাটনীপাড়া মোড়ের দশ গজ পশ্চিমে হাতের বামপাশে
                         </p>
                         <a href="https://www.google.com/maps/search/?api=1&query=পাটনীপাড়া+মোড়" target="_blank" rel="noopener noreferrer"
                             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-indigo-600 text-indigo-700 hover:text-white border border-indigo-300 font-semibold text-sm transition shadow-sm">
@@ -550,7 +550,7 @@
                     showToast('আপনার ভর্তির অনুরোধ সফলভাবে পাঠানো হয়েছে!', true);
                     form.reset();
                 } else {
-                    showToast(result.message || 'পাঠানো যায়নি, অনুগ্রহ করে Web3Forms Access Key চেক করুন।', false);
+                    showToast(result.message || 'পাঠানো যায়নি, অনুগ্রহ করে পরে আবার চেষ্টা করুন।', false);
                 }
             } catch (err) {
                 showToast('নেটওয়ার্ক সমস্যা হয়েছে! দয়া করে আবার চেষ্টা করুন।', false);
