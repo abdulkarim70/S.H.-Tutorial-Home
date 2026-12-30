@@ -118,30 +118,48 @@
         </div>
     </header>
 
-    <!-- Teacher Info Pop-up Modal (Only place showing teacher info) -->
+    <!-- Teacher Info Pop-up Modal (Updated Text) -->
     <div id="teacher-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
-        <div class="modal-pop relative w-full max-w-2xl bg-white rounded-3xl p-7 sm:p-10 shadow-2xl border border-indigo-100">
-            <button type="button" id="close-teacher-modal" aria-label="Close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-100 hover:bg-rose-100 text-slate-600 hover:text-rose-600 flex items-center justify-center transition">
+        <div class="modal-pop relative w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-white rounded-3xl p-6 sm:p-9 shadow-2xl border border-indigo-100">
+            <button type="button" id="close-teacher-modal" aria-label="Close" class="sticky top-0 float-right w-10 h-10 rounded-full bg-slate-100 hover:bg-rose-100 text-slate-600 hover:text-rose-600 flex items-center justify-center transition">
                 <i class="fa-solid fa-xmark text-xl"></i>
             </button>
 
-            <div class="flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
-                <img src="./sh%20logo.jpeg" alt="শরিফ হাসান সুমন" class="w-28 h-28 rounded-full object-cover ring-4 ring-indigo-50 shadow-lg shrink-0">
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
+                <img src="./sh%20logo.jpeg" alt="শরিফ হাসান (সুমন)" class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover ring-4 ring-indigo-50 shadow-lg shrink-0">
                 <div class="space-y-3">
-                    <span class="inline-block px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 text-xs font-bold uppercase tracking-wider">শিক্ষক ও পরিচালক</span>
-                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">শরিফ হাসান সুমন</h2>
-                    <p class="text-slate-700 leading-relaxed text-base">
-                        আমি শরিফ হাসান সুমন, ইসলামপুরের S.H Tutorial Home-এর শিক্ষক ও পরিচালক। অষ্টম শ্রেণির গণিত, নবম–দশম/SSC-র গণিত ও উচ্চতর গণিত এবং একাদশ–দ্বাদশ/HSC-র উচ্চতর গণিত ও ICT পড়াই। আমার লক্ষ্য, শিক্ষার্থীরা যেন ভয় কাটিয়ে সহজভাবে বিষয়গুলো বুঝতে পারে।
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">শরিফ হাসান (সুমন)</h2>
+                    <p class="inline-block px-3.5 py-1 rounded-full bg-indigo-100 text-indigo-700 text-xs sm:text-sm font-semibold">
+                        প্রভাষক (গণিত) | Creator of S.H TUTORIAL HOME
                     </p>
-                    <div class="pt-2 flex flex-wrap justify-center sm:justify-start gap-3">
-                        <a href="tel:+8801789002001" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition shadow-sm">
-                            <i class="fa-solid fa-phone"></i> 01789 002 001
-                        </a>
-                        <a href="https://wa.me/+8801789002001" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition shadow-sm">
-                            <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
-                        </a>
-                    </div>
                 </div>
+            </div>
+
+            <div class="mt-6 space-y-4 text-slate-700 leading-relaxed text-[15px] sm:text-base">
+                <p>
+                    আমি শরিফ হাসান (সুমন), একজন গণিতপ্রেমী শিক্ষক। গণিত ও উচ্চতর গণিতকে শিক্ষার্থীদের কাছে সহজ, আনন্দদায়ক ও বোধগম্য করে উপস্থাপন করাই আমার মূল লক্ষ্য।
+                </p>
+                <p>
+                    আমি বিশ্বাস করি, গণিত শুধু মুখস্থ করার বিষয় নয়; বরং এটি যুক্তি, বিশ্লেষণ ও সৃজনশীল চিন্তাশক্তি বিকাশের অন্যতম মাধ্যম।
+                </p>
+                <p>
+                    শিক্ষার্থীদের মৌলিক ধারণা পরিষ্কার করা, অধ্যায়ভিত্তিক বিশ্লেষণ, লেকচার শিটের মাধ্যমে পাঠদান, বোর্ড প্রশ্নের সমাধান এবং নিয়মিত মূল্যায়নের মাধ্যমে তাদের সঠিক শিক্ষাগত দিকনির্দেশনা দেওয়ার চেষ্টা করি।
+                </p>
+                <p>
+                    আমি <strong>S.H TUTORIAL HOME</strong>-এর স্রষ্টা। এই প্রতিষ্ঠানের মাধ্যমে শিক্ষার্থীদের গণিত, উচ্চতর গণিত ও আইসিটি বিষয়ে মানসম্মত শিক্ষা এবং সঠিক দিকনির্দেশনা প্রদান করে তাদের সফলতার পথে এগিয়ে নিতে কাজ করে যাচ্ছি।
+                </p>
+                <p class="p-4 rounded-2xl bg-indigo-50 border border-indigo-100 text-indigo-900 font-semibold italic">
+                    আমার বিশ্বাস—সঠিক দিকনির্দেশনা, অধ্যবসায় ও আত্মবিশ্বাসই সফলতার চাবিকাঠি।
+                </p>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap justify-center sm:justify-start gap-3">
+                <a href="tel:+8801789002001" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition shadow-sm">
+                    <i class="fa-solid fa-phone"></i> 01789 002 001
+                </a>
+                <a href="https://wa.me/+8801789002001" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition shadow-sm">
+                    <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
+                </a>
             </div>
         </div>
     </div>
